@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | MapFileConvert</title>
+    <meta name="description" content="Mengenal lebih jauh tentang MapFileConvert dan misi kami menyediakan utilitas spasial yang aman.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" style="display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: inherit;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+                    <span>MapFileConvert</span>
+                </a>
+            </div>
+            <div class="privacy-badge">
+                <span class="indicator"></span>
+                Pemrosesan 100% Client-Side
+            </div>
+        </div>
+    </header>
+
+    <main class="app-main-wrapper">
+        <div class="app-content">
+            <div class="card">
+                <h2>Tentang Kami</h2>
+                <p class="subtitle">Mengenal lebih jauh tentang MapFileConvert.</p>
+                
+                <div class="legal-content">
+                    <p>Selamat datang di <strong>MapFileConvert</strong>!</p>
+                    
+                    <p>MapFileConvert lahir dari rasa frustrasi yang sering dialami oleh para profesional GIS, surveyor, dan penggiat pemetaan: sulitnya mencari alat konversi spasial yang gratis, cepat, dan aman.</p>
+                    
+                    <p>Sebagian besar alat di internet mengharuskan Anda mengunggah data pemetaan rahasia Anda ke server pihak ketiga. Kami mengubah hal tersebut. Dibangun oleh pengembang web yang peduli pada efisiensi dan keamanan data, MapFileConvert dirancang untuk memproses seluruh data Anda secara lokal (Client-Side) di dalam browser. Tidak ada data yang bocor, tidak ada server yang menyimpan file Anda.</p>
+                    
+                    <h3>Misi Kami</h3>
+                    <p>Menyediakan utilitas spasial tingkat profesional yang bisa diakses oleh siapa saja—mulai dari mahasiswa, surveyor lapangan, hingga analis GIS tingkat lanjut—tanpa biaya dan tanpa mengorbankan privasi data.</p>
+
+                    <h3>Dukung Kami</h3>
+                    <p>Tool ini 100% gratis. Keberadaan iklan di situs ini semata-mata untuk membantu kami menutupi biaya pemeliharaan domain dan memastikan layanan ini bisa terus hidup dan berkembang.</p>
+                </div>
+            </div>
+        </div>
+
+        <aside class="ad-sidebar">
+            <div class="ad-sidebar-sticky">
+                <p class="ad-sidebar-label">Iklan</p>
+                <div class="ad-slot ad-slot-sidebar">
+                    <div class="ad-placeholder-inner">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                        <p>Ruang Iklan</p>
+                        <span>300 &times; 250</span>
+                    </div>
+                </div>
+                <div class="ad-slot ad-slot-sidebar-tall" style="margin-top:1.25rem;">
+                    <div class="ad-placeholder-inner">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                        <p>Ruang Iklan</p>
+                        <span>300 &times; 600</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="app-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="logo footer-logo">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+                    <span>MapFileConvert</span>
+                </div>
+                <p>Alat utilitas spasial profesional yang memproses data Anda 100% secara lokal di browser. Aman, cepat, dan gratis.</p>
+                <p class="copyright">&copy; <span id="current-year"></span> MapFileConvert. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Legal & Info</h4>
+                <ul>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Syarat & Ketentuan</a></li>
+                    <li><a href="#" id="contact-link">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
